@@ -1,0 +1,421 @@
+@font-face {
+    font-family: "corporateA";
+    src: url("font/CorporateA.ttf");
+}
+
+@font-face {
+    font-family: "corporateS";
+    src: url("font/CorporateS.ttf");
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    
+}
+
+nav a {
+    text-decoration: none;
+    color: inherit;
+}
+
+nav button {
+    background-color: black;
+    color: white;
+    font-family: "corporateS";
+    font-weight: bold;
+    padding: 6px;
+    border-radius: 30px;
+    border: none;
+    width: 150px;
+    font-size: 1em;
+}
+
+nav button:hover, button.on {
+    background-color: #0077CC;
+    transition: all .6s;
+}
+
+nav img {
+    width: 6vw;
+    height: auto;
+    animation: logo_animation 10s infinite;
+}
+
+
+
+@keyframes logo_animation {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+
+button.vide {
+    color: white;
+    border: solid 2px white;
+    background-color: transparent;
+    padding: 10px;
+    border-radius: 30px;
+    font-size: 1em;
+    transition: all .4s;
+    width: 10vw;
+}
+
+button.vide:hover {
+    transition: all .4s;
+    background-color: rgba(255, 255, 255, 0.4);
+}
+
+button.rempli {
+    color: white;
+    border: solid 2px #0077CC;
+    background-color: #0077CC;
+    padding: 10px;
+    border-radius: 30px;
+    font-size: 1em;
+    transition: all .4s;
+    width: 10vw;
+}
+
+button.rempli:hover {
+    background-color: #296B99;
+    border-color: #296B99;
+}
+
+/* Page accueil */
+
+section.haut_page {
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    padding-left: 10vw;
+}
+
+.accueil {
+    background-image: url("https://cedzeedev.github.io/mercedes/quisommesnous/imgprincipale.jpg");
+}
+
+.marche {
+    background-image: url("https://cedzeedev.github.io/mercedes/marche/imgprincipale.png");
+}
+
+.swot {
+    background-image: url("https://cedzeedev.github.io/mercedes/swot/imgprincipale.png");
+}
+
+.pestel {
+    background-image: url("https://cedzeedev.github.io/mercedes/pestel/imgprincipale.png");
+}
+
+.porter {
+    background-image: url("https://cedzeedev.github.io/mercedes/porter/imgprincipale.png");
+}
+
+.rse {
+    background-image: url("https://cedzeedev.github.io/mercedes/rse/imgprincipale.png");
+}
+
+section.haut_page h1 {
+    margin-top: 30vh;
+    margin-bottom: 0;
+    font-family: "corporateA";
+    color: white;
+    font-size: 4em;
+}
+
+section.haut_page p {
+    color: white;
+    font-family: "corporateS";
+}
+
+main {
+    padding: 40px;
+}
+
+main h2, main h3 {
+    margin-bottom: 50px;
+    font-family: "corporateA";
+    font-size: 2.2em;
+    margin-left: 90px;
+}
+
+main h3 {
+    font-size: 1.7em;
+    margin-top: 10vh;
+}
+
+article {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-bottom: 65px;
+}
+
+aside.texte {
+    width: 35vw;
+}
+
+aside img {
+    width: 35vw;
+    height: 100%;
+    border-radius: 30px;
+}
+
+aside p.titre {
+    font-family: "corporateA";
+    font-weight: bold;
+    font-size: 1.7em;
+}
+
+aside p.contenu {
+    font-family: "corporateS";
+}
+
+
+section.produits {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+section.produits div {
+    width: 20vw;
+    height: 55vh;
+}
+
+div.produit {
+    background-size: cover;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    color: white;
+    padding: 10px;
+}
+
+div.produit p.soustitre {
+    margin-top: auto;
+    font-family: "corporateA";
+    font-size: 1.7em;
+    margin-bottom: 0;
+}
+
+div.produit p.categorie {
+    font-family: "corporateS";
+    font-weight: bold;
+    margin-bottom: 0;
+}
+
+div.produit p.description {
+    font-family: "corporateS";
+    margin-top: 0;
+}
+
+div.berlines {
+    background-image: url('https://cedzeedev.github.io/mercedes/quisommesnous/produits/berline.png');
+}
+
+div.suv {
+    background-image: url("https://cedzeedev.github.io/mercedes/quisommesnous/produits/suv.png");
+}
+
+div.electrique {
+    background-image: url("https://cedzeedev.github.io/mercedes/quisommesnous/produits/electrique.png");
+}
+
+div.sport {
+    background-image: url("https://cedzeedev.github.io/mercedes/quisommesnous/produits/sport.png");
+}
+
+div.utilitaire {
+    background-image: url("https://cedzeedev.github.io/mercedes/quisommesnous/produits/utilitaire.png");
+}
+
+div.bmw {
+    background-image: url("https://cedzeedev.github.io/mercedes/marche/Concurrents/bmw.png");
+}
+
+div.audi {
+    background-image: url("https://cedzeedev.github.io/mercedes/marche/Concurrents/audi.png");
+}
+
+div.tesla {
+    background-image: url("https://cedzeedev.github.io/mercedes/marche/Concurrents/tesla.png");
+}
+
+p.information {
+    font-family: "corporateS";
+    margin-left: 90px;
+}
+
+section.cartes {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+section.cartes div {
+    background-color: #D9D9D9;
+    border-radius: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 10px;
+    width: 25vw;
+    text-align: center;
+    transition: all .4s;
+}
+
+section.cartes div:hover {
+    transition: all .4s;
+    background-color: darkgray;
+}
+
+section.cartes div img {
+    width: 3vw;
+    height: auto;
+}
+
+section.cartes div h3 {
+    margin: 0;
+    font-family: "corporateS";
+}
+
+section.cartes div p {
+    font-family: "corporateS";
+}
+
+/* Footer */
+
+footer {
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    margin-top: 50px;
+}
+
+footer button {
+    background-color: transparent;
+    color: white;
+    border: none;
+    padding: 20px;
+    transition: all .4s;
+}
+
+footer button:hover {
+    transition: all .4s;
+    background-color: gray;
+    border-radius: 30px;
+}
+
+footer section {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+footer img {
+    width: 15vw;
+    height: auto;
+    border-radius: 16px;
+}
+
+footer hr {
+    width: 70vw;
+    margin-top: 50px;
+}
+
+footer div {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+footer div p.titre_page {
+    color: white;
+    font-family: corporateS;
+    font-weight: bold;
+}
+
+footer div a {
+    text-decoration: none;
+    color: white;
+    font-family: "corporateS";
+    margin-bottom: 10px;
+}
+
+footer div.reseaux {
+    color: white;
+    font-family: "corporateA";
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+footer div.reseaux img {
+    width: 2vw;
+    border-radius: 0;
+    height: auto;
+}
+
+footer div.reseaux button {
+    border: 2px solid white;
+    border-radius: 30px;
+}
+
+section.tableau {
+    display: flex;
+    justify-content: center;
+    font-family: "corporateS";
+}
+
+table {
+    border-spacing: 0;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-left: 90px;
+}
+
+section.tableau td {
+    background-color: #D9D9D9;
+    border: 1px solid black;
+    margin:0;
+    padding: 15px;
+}
+
+tr.intitule td {
+    background-color: black;
+    color: white;
+}
+
+ul {
+    margin-left: 90px;
+    color: #0077CC;
+}
+
+ul li a {
+    text-decoration: none;
+    color: #0077CC;
+}
