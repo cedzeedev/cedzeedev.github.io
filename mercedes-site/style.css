@@ -91,6 +91,7 @@ button.rempli {
     font-size: 1em;
     transition: all .4s;
     width: 10vw;
+    margin-left: 20px;
 }
 
 button.rempli:hover {
@@ -100,7 +101,7 @@ button.rempli:hover {
 
 /* Page accueil */
 
-section.haut_page {
+header {
     background-size: cover;
     height: 100vh;
     display: flex;
@@ -108,31 +109,31 @@ section.haut_page {
     padding-left: 10vw;
 }
 
-.accueil {
+#accueil {
     background-image: url("https://cedzeedev.github.io/mercedes/quisommesnous/imgprincipale.jpg");
 }
 
-.marche {
+#marcheHeader {
     background-image: url("https://cedzeedev.github.io/mercedes/marche/imgprincipale.png");
 }
 
-.swot {
+#swotHeader {
     background-image: url("https://cedzeedev.github.io/mercedes/swot/imgprincipale.png");
 }
 
-.pestel {
+#pestelHeader {
     background-image: url("https://cedzeedev.github.io/mercedes/pestel/imgprincipale.png");
 }
 
-.porter {
+#porterHeader {
     background-image: url("https://cedzeedev.github.io/mercedes/porter/imgprincipale.png");
 }
 
-.rse {
+#rseHeader {
     background-image: url("https://cedzeedev.github.io/mercedes/rse/imgprincipale.png");
 }
 
-section.haut_page h1 {
+header h1 {
     margin-top: 30vh;
     margin-bottom: 0;
     font-family: "corporateA";
@@ -140,7 +141,7 @@ section.haut_page h1 {
     font-size: 4em;
 }
 
-section.haut_page p {
+header p {
     color: white;
     font-family: "corporateS";
 }
@@ -178,10 +179,12 @@ aside img {
     border-radius: 30px;
 }
 
-aside p.titre {
+aside h3 {
     font-family: "corporateA";
     font-weight: bold;
     font-size: 1.7em;
+    margin-left: 0;
+    margin-top: 0;
 }
 
 aside p.contenu {
@@ -263,6 +266,7 @@ div.tesla {
 p.information {
     font-family: "corporateS";
     margin-left: 90px;
+    margin-bottom: 50px;
 }
 
 section.cartes {
